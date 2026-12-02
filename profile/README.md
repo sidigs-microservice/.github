@@ -65,7 +65,7 @@ gateway, and one web app with a dedicated workspace for every role.
 <a href="https://github.com/sidigs-microservice/sidigs-canteen-service"><img src="./assets/repos/sidigs-canteen-service.svg" alt="sidigs-canteen-service: merchants · point of sale" width="49%" /></a>
 <a href="https://github.com/sidigs-microservice/sidigs-registration-service"><img src="./assets/repos/sidigs-registration-service.svg" alt="sidigs-registration-service: school onboarding" width="49%" /></a>
 
-<a href="https://github.com/sidigs-microservice/sidigs-pkl-service"><img src="./assets/repos/sidigs-pkl-service.svg" alt="sidigs-pkl-service (in development): internships (PKL)" width="49%" /></a>
+<a href="https://github.com/sidigs-microservice/sidigs-pkl-service"><img src="./assets/repos/sidigs-pkl-service.svg" alt="sidigs-pkl-service: internships · journals · visits" width="49%" /></a>
 
 <img src="./assets/repos/group-platform.svg" alt="PLATFORM & DOCS" width="100%" />
 
