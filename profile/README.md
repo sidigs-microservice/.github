@@ -44,7 +44,7 @@ gateway, and one web app with a dedicated workspace for every role.
 <a href="https://github.com/sidigs-microservice/sidigs-web-app"><img src="./assets/repos/sidigs-web-app.svg" alt="sidigs-web-app: Next.js · every role" width="49%" /></a>
 <a href="https://github.com/sidigs-microservice/sidigs-api-gateway"><img src="./assets/repos/sidigs-api-gateway.svg" alt="sidigs-api-gateway: routing · auth · flags" width="49%" /></a>
 
-<a href="https://github.com/sidigs-microservice/sidigs-attendance-ingress-service"><img src="./assets/repos/sidigs-attendance-ingress-service.svg" alt="sidigs-attendance-ingress-service (in development): RFID · device attendance" width="49%" /></a>
+<a href="https://github.com/sidigs-microservice/sidigs-attendance-ingress-service"><img src="./assets/repos/sidigs-attendance-ingress-service.svg" alt="sidigs-attendance-ingress-service: RFID readers · HMAC · taps to Academic and HR" width="49%" /></a>
 
 <img src="./assets/repos/group-core.svg" alt="CORE SERVICES" width="100%" />
 
